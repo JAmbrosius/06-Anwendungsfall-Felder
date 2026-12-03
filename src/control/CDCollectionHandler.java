@@ -16,7 +16,8 @@ public class CDCollectionHandler {
      * @param amounts - Platzgrößen der einzelnen CD-Ständer.
      */
     public CDCollectionHandler(int[] amounts){
-        //TODO: 01 - Konstruktor fertigstellen.
+        allCDs = new CompactDisc[amounts.length][];    //Die Anzahl der zu verwaltenden Arrays entspricht der Anzahl der Zahlen in amounts. Die Zahlen wiederum stehen für die Größe eines CD-Ständers.
+        //TODO: 01 - Konstruktor fertigstellen - die Arrays in allCDs müssen jeweils die Länge bekommen, die in amounts mitgegeben wird.
 
     }
 
